@@ -48,7 +48,19 @@ The initial inspection includes:
 - Sample records.
 - Missing values.
 - Duplicate records.
+## 9. Dataset Statistics
 
+The original dataset contains:
+- Total records: 205,052
+- Total columns: 6
+
+After data cleaning:
+- Remaining records: 154,475
+- Removed records: 50,577
+
+The cleaning process focused on handling missing Review values and removing exact duplicate records.
+
+The cleaned dataset was retained for further exploratory analysis and machine learning.
 The analysis will help identify data quality issues before preprocessing and model training.
 
 **Contribution:** EDA analysis and documentation for the Product Review Classifier project.
