@@ -43,9 +43,3 @@ Lekaa mohamed
 mohamed hessiuen
 Doha ahmed
 farida mohamed 
-خ
-ا
-فث
-اصبر
-فقق
-فث
