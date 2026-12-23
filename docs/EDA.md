@@ -63,4 +63,16 @@ The cleaning process focused on handling missing Review values and removing exac
 The cleaned dataset was retained for further exploratory analysis and machine learning.
 The analysis will help identify data quality issues before preprocessing and model training.
 
+## 10. Sentiment Distribution Analysis
+
+The sentiment distribution analysis aims to understand the balance between positive, negative, and neutral customer reviews.
+
+The analysis includes:
+- Counting reviews in each sentiment category.
+- Calculating the percentage of each sentiment class.
+- Identifying possible class imbalance.
+- Visualizing sentiment distribution using a bar chart.
+
+These findings help determine whether the dataset requires class balancing techniques before model training.
+
 **Contribution:** EDA analysis and documentation for the Product Review Classifier project.
