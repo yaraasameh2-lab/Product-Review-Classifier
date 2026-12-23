@@ -46,3 +46,7 @@ farida mohamed
 ## Application Preview
 
 ![Product Review Classifier GUI](docs/Screenshot%202026-11-28%20133714.png)
+
+## Model Evaluation Results
+
+![Model Evaluation Results](docs/Screenshot%202026-11-28%20133556.png)
