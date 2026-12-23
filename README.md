@@ -43,3 +43,6 @@ Lekaa mohamed
 mohamed hessiuen
 Doha ahmed
 farida mohamed 
+## Application Preview
+
+![Product Review Classifier GUI](docs/gui_home.png)
