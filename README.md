@@ -45,4 +45,4 @@ Doha ahmed
 farida mohamed 
 ## Application Preview
 
-![Product Review Classifier GUI](docs/gui_home.png)
+![Product Review Classifier GUI](docs/Screenshot%202026-11-28%20133714.png)
