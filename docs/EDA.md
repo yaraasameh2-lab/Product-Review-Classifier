@@ -38,5 +38,17 @@ The objective of this phase is to explore the Product Review dataset, understand
 - Statistical summaries.
 - Exploratory visualizations.
 - Key findings and insights.
+  ## 8. Dataset Overview and Initial Inspection
+
+The dataset contains customer product reviews and related product information.
+
+The initial inspection includes:
+- Dataset shape (number of rows and columns).
+- Column names and data types.
+- Sample records.
+- Missing values.
+- Duplicate records.
+
+The analysis will help identify data quality issues before preprocessing and model training.
 
 **Contribution:** EDA analysis and documentation for the Product Review Classifier project.
